@@ -26,7 +26,8 @@ Public, lighthearted Japanese-learning microsite for Angela: gentle storybook ma
 
 ## Source of truth / coordination
 - Canonical GitHub repo: `Kiwinokoto/nihongo`; project identity in `.agentctl.json`.
-- Before writing inspect GitHub branch/remote/latest commits and any local changes, then acquire AgentCtl lease `repo:Kiwinokoto/nihongo`. Never overwrite another agent's work or bypass a lease.
+- Before writing inspect GitHub branch/remote/latest commits, local changes and concurrent work; check AgentCtl when available. Isolated local edits, tests and commits can continue without AgentCtl or RDC. Prefer the exact `repo:Kiwinokoto/nihongo` lease for shared mutation when available. If unavailable, independently verify exclusive ownership and follow the authorized project procedure before publication; defer integration when uncertain. Respect known conflicts and existing leases; never overwrite another agent's work or resume a managed mutation after losing its lease.
+- AgentCtl is cooperative coordination, not a prerequisite for native Git or independent local work. No new mandatory dependency, transparent command interception or additional restriction without prior explicit approval of impact, failure modes, alternatives and rollback. Preserve permissions, GitHub protection, required CI and existing deployment guards.
 - For deployment acquire `service:nihongo`, `deploy:vps-personal/nihongo` and `host:vps-personal/docker` with a live session, and verify independent existing containers remain untouched.
 - Develop on `dev/*`, run targeted tests and browser checks, use PR/CI protections; never force-push. Promote only after tests and user-authorised release.
 - Keep repository public. Do not commit secrets, tokens, SSH keys, user profiles, source-machine paths, browser storage or logs.
