@@ -85,8 +85,8 @@ credentials, visitor progress, or private files.
 Before deployment check canonical GitHub main, runtime commit, local state, tests,
 AgentCtl `repo:Kiwinokoto/nihongo` and deployment/service/Docker leases. Never
 force-push or change other applications. See [AGENTS.md](AGENTS.md) and
-[BACKLOG.md](BACKLOG.md) for coordination and next work. The future optional
-romance-easter-egg direction (not implemented) is noted in
+[BACKLOG.md](BACKLOG.md) for coordination and next work. Notes on tone and
+optional side stories are in
 [docs/CREATIVE_DIRECTION.md](docs/CREATIVE_DIRECTION.md).
 
 
@@ -134,8 +134,8 @@ The workshop tracks its own reading discoveries under
 
 After eight distinct advanced readings, an original **close-up postcard**
 featuring the same two travellers may be opened from the workshop. Their
-earlier distant village scene remains on the homepage. No story viewing,
-romance preference or identity is recorded.
+earlier distant village scene remains on the homepage. No story viewing
+or identity is recorded.
 
 See `docs/ADVANCED_KANA.md` for scope and language-review limitations.
 

@@ -1,6 +1,6 @@
-# Kotoba no Tabi — creative direction and future easter eggs
+# Kotoba no Tabi — creative direction and optional side stories
 
-Status: **first optional scene implemented in Pass 4**, further ideas remain design research. The BL touch is deliberately allusive; there are no explicit romantic images or mandatory stories.
+Status: **first optional scene implemented in Pass 4**, further ideas remain design research. Side stories stay gentle and are never mandatory.
 
 ## The atmosphere we are protecting
 
@@ -8,10 +8,8 @@ A miniature, welcoming, luminous Japan: sakura blossoms, quiet forests, temple p
 beautiful local food, soft lantern light, small acts of kindness. The interactive map
 must remain simple and readable; the learning activity always comes first.
 
-For a future adult-reader layer, add **subtle boys' love (BL) story echoes** as optional
-discoveries. They are a warm wink to readers who recognise them, not a genre label
-splashed across the site. These preferences are project design ideas, not an identifiable
-learner profile. Do not record private reading habits or infer age from browsing.
+Small side stories about two travellers can be found as optional discoveries.
+Do not record reading habits or infer age from browsing.
 
 ### Implemented: Lantern Evening (Pass 4)
 
@@ -25,8 +23,7 @@ and does not change language progress:
 
 Three original SVGs generated reproducibly from the Python standard library,
 stored under `assets/stories/`. No copied artwork or published fictional characters.
-Romance is a possible gentle reading, but no explicit label or preference data
-appears in the learner UI. The Japanese lines should get a fluent-human check
+The Japanese lines should get a fluent-human check
 before being reused as formal teaching material.
 
 ### Other optional scene sketches (NOT yet implemented)
@@ -36,32 +33,20 @@ before being reused as formal teaching material.
    practise `ふたり` ("two people", once introduced) or a natural dialogue.
 2. **Bookshop / forest path.** Two bookmarks placed side by side, a pressed flower,
    a tiny note and a knowing reply: `いっしょに いこう。` ("Let's go together").
-   Could support a future short adult conversation module.
+   Could support a future short conversation module.
 3. **Optional "two travellers" postcards.** Only after the learner actively opens a
-   small side story. Adult characters, warm personalities, mutual respect; romantic
-   subtext can stay understated.
+   small side story. Warm personalities, mutual respect.
 
 These are **new original characters and stories**, not borrowed manga figures or
-re-created copyrighted panels. Never place sexuality or romantic content in the
-foundational kana lesson; no coercive pairing, fan-service, stereotypes, or
-adult/child ambiguity. The experience should remain all-ages comfortable by default.
-Future romance scenes, if added, should be opt-in and suitable for adults without
-explicit imagery. Do not gate language progress behind side stories.
+re-created copyrighted panels. Keep them out of the
+foundational kana lesson. The experience stays suitable for all ages. Do not gate language progress behind side stories.
 
-### Editorial reference shelf (inspiration, NOT redistributable assets)
+### Artwork rules
 
-- **Sasaki and Miyano**, Shou Harusono — everyday tenderness and the pleasure of
-  mutual discovery; publisher: https://yenpress.com/series/sasaki-and-miyano
-- **Given**, Natsuki Kizu — emotions expressed gently through music and relationships;
-  publisher: https://www.sublimemanga.com/given
-- **Seaside Stranger / Umibe no Étranger**, Kii Kanna — soft light, coastal air,
-  expressive silence and gentle emotional atmosphere;
-  publisher: https://sevenseasentertainment.com/series/seaside-stranger/
-
-Use these to discuss *mood*, not as an asset source: no copied covers, character
-designs, named cameos, logos, lines, panels or imitation of a living artist's
-identifiable style. All shipped artwork and narratives must be independently made
-and properly licensed. The original SVG map is not to be overwritten casually.
+No copied covers, character designs, named cameos, logos, lines, panels or
+imitation of a living artist's identifiable style. All shipped artwork and
+narratives must be independently made and properly licensed. The original SVG map
+is not to be overwritten casually.
 
 ## Food and everyday cultural discoveries
 
@@ -94,9 +79,8 @@ private food interests into individual tracking/profiles.
 The small adult travellers are now larger in the original village panorama and
 the compact main hero. One has dark hair and a cool-toned coat; the other has
 warm brown hair and lighter clothing. Each carries a matching blossom charm.
-These are deliberately **original** figures with subtle mutual chemistry,
-not existing manga characters. The friendship-versus-romance reading is left
-to the viewer, and neither identity nor reader preference is stored.
+These are deliberately **original** figures, not existing manga characters.
+No reader preference is stored.
 
 A mild, nonspoiler clue in the word-postcard collection makes the optional
 Lantern Evening easier to discover. Preserve its one-word-postcard unlock and
@@ -111,8 +95,8 @@ village / hero**. A closer portrait, with matching charms and a small
 continuation of the lantern-festival promise, appears only **after eight
 correct optional advanced kana reading challenges**, counted across both
 hiragana and katakana. The small story is not a primary navigation stop and
-cannot change base-kana progress. It stays modestly romantic, original,
-adult and non-explicit; no licensed manga artwork or characters are used.
+cannot change base-kana progress. It stays gentle and original;
+no licensed manga artwork or characters are used.
 
 The closer image is generated as `assets/art/travellers-closeup.svg` by
 `tools/draw_destinations.py` from our **existing original procedural figures**.
@@ -127,5 +111,5 @@ original illustrations**: distant village to a railway teaser after the
 first real learning success, then the close-up postcard after eight advanced
 kana readings. The journal celebrates complete basic hiragana and katakana
 separately. Kanji is a later chapter, never unlocked by a placeholder.
-Do not force romance into lessons, store reading preferences, or auto-advance
+Do not force the story into lessons, store reading preferences, or auto-advance
 the imagery. See `docs/STORY_MILESTONES.md` for the exact milestone contract.

@@ -48,5 +48,5 @@ public repository; only optimized gallery assets are committed.
 ## Forward-looking
 
 More original chapters can be added after feedback from Angela, particularly
-for the first kanji. Avoid duplicate rewards presented as new original art,
-romance identification in UI, or new personal data fields.
+for the first kanji. Avoid duplicate rewards presented as new original art
+or new personal data fields.
